@@ -1,141 +1,87 @@
-> **Note:** These files are renamed from .hmod to .hnmod. Their contents are unchanged and they are untested on Starling. The original .hmod files are in the v2.0-26.3 release.
+# Starling mods: .smod and .hnmod
 
-<div align="center">
+Real .smod and .hnmod releases collected from their authors. None are tested or code-reviewed. Native mods run with full access, so install only ones you trust. .smod is for Sunrise-based Starling (0.9.1+); current Starling does not run old .hnmod mods. Some mods automate play, which many servers forbid.
 
-# Horizon Helpful Mods
+- [Website](https://abdulhameed8656006-prog.github.io/horizon-helpful-mods/)
+- [Download all (zip)](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/releases/latest)
 
-100 helpful mods for Horizon 26.3
-
-![Game](https://img.shields.io/badge/Game-26.3-3C8527?style=for-the-badge) ![Mods](https://img.shields.io/badge/Mods-100-1E88E5?style=for-the-badge)
-
-[**Download all mods (zip)**](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/releases/latest)
-
-
-
-[**Browse the website**](https://abdulhameed8656006-prog.github.io/horizon-helpful-mods/)
-
-</div>
-
-## Screenshots
-
-<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/screenshots/minimap_worldmap_waypoints_reworked/create-waypoint.png" width="400" alt="Minimap, Worldmap and waypoints reworked"> <img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/screenshots/voice_chat/1.png" width="400" alt="Voice Chat"> <img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/screenshots/earshot/1.jpg" width="400" alt="Earshot"> <img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/screenshots/jade_horizon/1.png" width="400" alt="Jade for Horizon"> 
-
-## Install
-
-Download the zip, unzip it and add only the mods you want in the launcher. Most are native mods that need a matching Horizon build.
-
-## Mods
-
-||Mod|What it does|Version|License|Authors|
-|-|-|-|-|-|-|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/iceandfire.png" width="40" alt="">|[Ice and Fire Community Edition](https://github.com/AdLf0208/iceandfire_community_edition)|A fire dragon end to end: its egg hatches in flame and the dragon takes flight.|0.2.17|LGPL-3.0-or-later|AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/securitycraft.png" width="40" alt="">|[SecurityCraft](https://github.com/AdLf0208/security_craft)|Keypads, reinforced doors and the rest of SecurityCraft's block protection, ported to Horizon.|0.3.43|MIT|Geforce132, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/zoom.png" width="40" alt="">|[Zoom](https://github.com/horizon-rust/horizon-mods/tree/main/native/zoom)|Hold a key to zoom in; the mouse wheel zooms further while you hold it.|3.0.5|MIT|Horizon|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/minimap_worldmap_waypoints_reworked.png" width="40" alt="">|[Minimap, Worldmap and waypoints reworked](https://github.com/Gurov08ruS/Minimap-Worldmap-and-waypoints-reworked)|An adaptive minimap and world map with named waypoints, portals, world borders and a biome readout.|0.8.2|GPL-3.0-only|daniliammo, Gurov08ruS|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/artifacts.png" width="40" alt="">|[Artifacts](https://github.com/AdLf0208/artifacts)|A Horizon port of artifacts.|0.2.56|MIT|ochotonida, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/fps_overlay.png" width="40" alt="">|[FPS Counter](https://github.com/horizon-rust/horizon-mods/tree/main/native/fps-overlay)|Frames per second in a corner of the screen, with the minimum and the 1% low.|3.0.4|MIT|Horizon|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/bridgingmod.png" width="40" alt="">|[Bridging Mod](https://github.com/AdLf0208/bridging_mod)|A port of Bridging Mod for Horizon: a right click in the air with a placeable block item fills the gap the player looks into, so a bridge can be built…|0.2.7|MIT|squeeglii, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/refinedstorage.png" width="40" alt="">|[Refined Storage](https://github.com/AdLf0208/refined_storage)|A Horizon port of refinedstorage.|0.2.50|MIT|refinedmods, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/appleskin_plus.png" width="40" alt="">|[AppleSkin +](https://github.com/Xileon-exe/appleskin_horizon)|The full AppleSkin HUD: saturation, exhaustion, held-food preview, estimated health, tooltips, F3.|2.0.0|Unlicense|squeek502, Xileon-exe|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/computercraft.png" width="40" alt="">|[CC: Tweaked](https://github.com/AdLf0208/cc_tweaked)|A Horizon port of computercraft.|0.2.86|CCPL-1.0|Daniel Ratcliffe, Aaron Mills, SquidDev, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/xnet.png" width="40" alt="">|[XNet](https://github.com/AdLf0208/xnet)|A controller, its cable network and an item channel that moves one item per ten ticks.|0.2.49|MIT|AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/oritech.png" width="40" alt="">|[Oritech](https://github.com/AdLf0208/oritech)|A Horizon port of oritech.|0.2.66|CC0-1.0|Me! - Rearth, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/pneumaticcraft.png" width="40" alt="">|[PneumaticCraft: Repressurized](https://github.com/AdLf0208/pneumaticcraft_repressurized)|A Horizon port of pneumaticcraft.|0.2.21|GPL-3.0-only|desht, MineMaarten, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/voice_chat.png" width="40" alt="">|[Voice Chat](https://github.com/JKearnsl/voice-chat)|Simple Voice Chat client for Horizon: proximity voice, positional audio, groups, push-to-talk, and voice activation.|1.1.2|MIT|JKearnsl|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/createaddition.png" width="40" alt="">|[Create Crafts & Additions](https://github.com/AdLf0208/create_crafts_and_additions)|A Horizon port of createaddition.|0.2.19|MIT|MRH0, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/create_reborn.png" width="40" alt="">|[Create Reborn](https://github.com/AdLf0208/create_reborn)|Kinetic rotation core (motor, shaft, cogwheel) for Horizon. Code MIT, assets regenerated.|0.1.39|MIT|Creators of Create, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/modularrouters.png" width="40" alt="">|[Modular Routers](https://github.com/AdLf0208/modular_routers)|A Horizon port of modularrouters.|0.2.44|MIT|Des Herriott, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/glassential.png" width="40" alt="">|[Glassential Renewed](https://github.com/AdLf0208/glassential_renewed)|A Horizon port of glassential.|0.2.31|MIT|bigenergy, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/buildinggadgets2.png" width="40" alt="">|[Building Gadgets 2](https://github.com/AdLf0208/building_gadgets)|A Horizon port of buildinggadgets2.|0.2.27|MIT|Direwolf20-MC, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/enderio.png" width="40" alt="">|[Ender IO](https://github.com/AdLf0208/ender_io)|A Horizon port of enderio.|0.2.41|Unlicense|Team-EnderIO, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/rftoolspower.png" width="40" alt="">|[RFTools Power](https://github.com/AdLf0208/rftoolspower)|A Horizon port of rftoolspower.|0.1.43|MIT|AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/fluxnetworks.png" width="40" alt="">|[Flux Networks](https://github.com/AdLf0208/flux_networks)|A Horizon port of fluxnetworks.|0.2.38|MIT|Sonar Sonic, BloCamLimb, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/incontrol.png" width="40" alt="">|[InControl!](https://github.com/AdLf0208/in_control)|Spawn and loot control driven by two JSON rule files a pack author edits by hand: config/incontrol/spawn.json denies a fresh mob by id, mod, dimension,…|0.2.45|MIT|McJty, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/transfer_labels.png" width="40" alt="">|[Transfer Labels](https://github.com/AdLf0208/transfer_labels)|A Horizon port of transfer_labels.|0.2.29|MIT|Buuz135, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/bigreactors.png" width="40" alt="">|[Extreme Reactors](https://github.com/AdLf0208/extreme_reactors)|Extreme Reactors' basic reactor and energizer: the mod's own simulation, fuel, waste, heat and FE, ported.|0.2.37|MIT|ZeroNoRyouki, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/deeperdarker.png" width="40" alt="">|[Deeper and Darker](https://github.com/AdLf0208/deeperdarker)|A Horizon port of deeperdarker.|0.1.32|GPL-3.0-only|KyaniteMods, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/sfm.png" width="40" alt="">|[Super Factory Manager](https://github.com/AdLf0208/super_factory_manager_sfm)|A Horizon port of sfm.|0.2.28|MPL-2.0|TeamDman, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/rustematica.png" width="40" alt="">|[Rustematica](https://github.com/Unknownday/rustematica)|Native Rust port of Litematica for Horizon: full-detail textured ghosts, import/auto-refresh, verification, Easy Place and .litematic capture.|1.0.4|LGPL-3.0-only|Unknownday|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/sushigocrafting.png" width="40" alt="">|[Sushi Go Crafting](https://github.com/AdLf0208/sushi_go_crafting)|A Horizon port of sushigocrafting.|0.2.31|MIT|Buuz135, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/rftoolsutility.png" width="40" alt="">|[RFTools Utility](https://github.com/AdLf0208/rftoolsutility)|The RFTools tank: 32,000 mB of one fluid, filled and drained with a bucket.|0.2.71|MIT|AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/the_lost_cities.png" width="40" alt="">|[The Lost Cities](https://github.com/AdLf0208/the_lost_cities)|A Horizon port of the_lost_cities.|0.1.78|MIT|McJty, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/keystrokes.png" width="40" alt="">|[Keystrokes](https://github.com/horizon-rust/horizon-mods/tree/main/native/keystrokes)|Your movement keys, mouse buttons and space bar in a corner, lit while held, with clicks per second.|3.0.3|MIT|Horizon|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/integrateddynamics.png" width="40" alt="">|[Integrated Dynamics](https://github.com/AdLf0208/integrated_dynamics)|A Horizon port of integrateddynamics.|0.2.46|MIT|rubensworks (aka kroeser), AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/compactmachines.png" width="40" alt="">|[Compact Machines](https://github.com/AdLf0208/compact_machines)|A Horizon port of compactmachines.|0.2.31|MIT|Davenonymous, RobotGryphon, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/extended_industrialization.png" width="40" alt="">|[Extended Industrialization](https://github.com/AdLf0208/extended_industrialization)|A Horizon port of extended_industrialization.|0.1.60|MIT|AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/hostilenetworks.png" width="40" alt="">|[Hostile Neural Networks](https://github.com/AdLf0208/hostile_neural_networks)|A Horizon port of hostilenetworks.|0.2.64|MIT|Shadows-of-Fire, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/extradisks.png" width="40" alt="">|[Extra Disks](https://github.com/AdLf0208/extra_disks)|A Horizon port of extradisks.|0.2.33|Apache-2.0|MelanX, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/naturesaura.png" width="40" alt="">|[Nature's Aura](https://github.com/AdLf0208/natures_aura)|A Horizon port of naturesaura.|0.2.39|MIT|Ellpeck, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/createdieselgenerators.png" width="40" alt="">|[Create Diesel Generators](https://github.com/AdLf0208/createdieselgenerators)|Diesel engines producing FE for Horizon, wired to create_reborn.|0.1.14|MIT|george8188625, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/mekanismgenerators.png" width="40" alt="">|[Mekanism: Generators](https://github.com/AdLf0208/mekanism_generators)|Heat generator and the graphite/lava energy chain from Mekanism: Generators, with the jar's burn times and FE rates.|0.2.26|MIT|Aidancbrady, Thommy101, Thiakil, pupnewfster, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/industrialforegoing.png" width="40" alt="">|[Industrial Foregoing](https://github.com/AdLf0208/industrial_foregoing)|A Horizon port of industrialforegoing.|0.2.52|MIT|Buuz135, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/earshot.png" width="40" alt="">|[Earshot](https://github.com/selfmonoraque5/earshot)|Proximity voice chat for servers running Simple Voice Chat or Plasmo Voice: 3D voices, push to talk, whisper and voice groups|2.1.8|MIT AND BSD-3-Clause|selfmonoraque5|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/createconnected.png" width="40" alt="">|[Create Connected](https://github.com/AdLf0208/createconnected)|Shear pin kinetic connector wired to create_reborn.|0.1.15|AGPL-3.0-or-later|hlysine, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/shulkerboxtooltip_hzn.png" width="40" alt="">|[Shulker Box Tooltip](https://github.com/Xileon-exe/Shulker-Box-Tooltip_horizon)|Shows what a shulker box, a bundle or another container holds inside its tooltip, as the original does.|1.0.2|MIT|Xileon-exe, MisterPeModder|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/neovitae.png" width="40" alt="">|[Neo Vitae](https://github.com/AdLf0208/neo_vitae)|A Horizon port of neovitae.|0.2.38|MIT|WayofTime, Saereth, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/the_bumblezone.png" width="40" alt="">|[The Bumblezone](https://github.com/AdLf0208/the_bumblezone)|A Horizon port of the_bumblezone.|0.1.18|LGPL-3.0-only|TelepathicGrunt, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/modern_industrialization.png" width="40" alt="">|[Modern Industrialization](https://github.com/AdLf0208/modern_industrialization)|A Horizon port of modern_industrialization.|0.2.62|MIT|Azerococo, Technici4n, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/minecolonies.png" width="40" alt="">|[MineColonies](https://github.com/AdLf0208/minecolonies)|A town hall founds a colony, a citizen joins and farms it — with generated art.|0.2.31|GPL-3.0-only|AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/evilcraft.png" width="40" alt="">|[EvilCraft](https://github.com/AdLf0208/evilcraft)|A Horizon port of evilcraft.|0.2.34|CC-BY-4.0|rubensworks (aka kroeser), AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/comforts.png" width="40" alt="">|[Comforts](https://github.com/AdLf0208/comforts)|A Horizon port of comforts.|0.2.14|LGPL-3.0-or-later|illusivesoulworks, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/little_big_redstone.png" width="40" alt="">|[Little Big Redstone](https://github.com/AdLf0208/little_big_redstone)|A microchip block that runs redstone logic on its circuit board.|0.2.25|MIT|AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/redstonepen.png" width="40" alt="">|[Redstone Pen](https://github.com/AdLf0208/redstone_pen)|A Horizon port of redstonepen.|0.2.25|MIT|stfwi, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/morered.png" width="40" alt="">|[More Red](https://github.com/AdLf0208/more_red)|A Horizon port of morered.|0.2.13|MIT|Commoble, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/justdirethings.png" width="40" alt="">|[Just Dire Things](https://github.com/AdLf0208/just_dire_things)|A Horizon port of justdirethings.|0.2.27|MIT|Direwolf20, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/laserio.png" width="40" alt="">|[LaserIO](https://github.com/AdLf0208/laserio)|A Horizon port of laserio.|0.2.33|MIT|Direwolf20, ErrorMikey, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/coords_hud.png" width="40" alt="">|[Coordinates HUD](https://github.com/horizon-rust/horizon-mods/tree/main/native/coords-hud)|Your coordinates and facing in a corner of the screen.|3.0.2|MIT|Horizon|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/integratedtunnels.png" width="40" alt="">|[Integrated Tunnels](https://github.com/AdLf0208/integrated_tunnels)|A Horizon port of integratedtunnels.|0.2.33|MIT|rubensworks (aka kroeser), AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/jade_horizon.png" width="40" alt="">|[Jade for Horizon](https://github.com/Pierddev/jade-horizon)|Shows what you are looking at: the block or entity under the crosshair, its mod, and details like growth, health and contents.|0.1.4|CC-BY-NC-SA-4.0|Pierddev|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/ench_desc.png" width="40" alt="">|[Enchantment Descriptions](https://github.com/Xileon-exe/enchantment-descriptions_horizon)|Lists what each enchantment does on an enchanted book's tooltip, in 27 languages.|1.0.4|LGPL-2.1-only|Xileon-exe, Darkhax|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/theurgy.png" width="40" alt="">|[Theurgy](https://github.com/AdLf0208/theurgy)|A Horizon port of theurgy.|0.2.35|MIT AND CC-BY-SA-4.0|Kli Kli, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/hub_atlas.png" width="40" alt="">|[Progress: Atlas](https://github.com/roman25565/hub-atlas-horizon)|A locked-down fork of World Atlas for one server: surface map only, player radar only, minimap, world map, waypoints and PNG export.|0.4.1-hub.3|MIT|publicusr, roman25565|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/functionalstorage.png" width="40" alt="">|[Functional Storage](https://github.com/AdLf0208/functional_storage)|A Horizon port of functionalstorage.|0.2.29|MIT|Buuz135, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/fallingleaves.png" width="40" alt="">|[Falling Leaves](https://github.com/AdLf0208/fallingleaves)|Leaves shed falling particles on decay and break.|0.22.2|MIT|Fourmisain, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/first_person_body.png" width="40" alt="">|[First Person Body](https://github.com/selfmonoraque5/first-person-body)|See your own body in first person: look down to see your legs and feet|3.0.1|MIT|selfmonoraque5|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/enderstorage.png" width="40" alt="">|[EnderStorage](https://github.com/AdLf0208/ender_storage_1_8)|A Horizon port of enderstorage.|0.2.24|MIT|chicken-bones, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/sillymoves.png" width="40" alt="">|[Silly Moves](https://github.com/Awin-G/horizon-silly-moves)|Horizon player animations: idle, walk/run, jump/fall/land, sneak, low health, hurt, swim, climb, elytra, riding, item use, swing, death, first-person body.|0.4.0|MIT|Awin-G|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/perf_boost.png" width="40" alt="">|[Performance Boost](https://github.com/Nirokx/horizon-perf-boost)|Switches costly video settings to fast values, puts yours back when off, and adds dynamic resolution.|2.0.0|MIT|Nirokx|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/map_preview.png" width="40" alt="">|[Map Preview](https://github.com/selfmonoraque5/map-preview)|See a map's picture in its tooltip and in its inventory slot, so you can tell your maps apart|2.0.9|MIT|selfmonoraque5|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/progress.png" width="40" alt="">|[Progress](https://github.com/roman25565/progress-horizon)|One install for the Progress server: brings its 8 client mods (login check, keys and perk screens, stack sizes, building, schematics, Create, map).|1.0.0|MIT|roman25565|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/hub_authme.png" width="40" alt="">|[Progress: Login](https://github.com/roman25565/authme-horizon)|Server access by whitelist, device binding and optional per-player keys, with no passwords typed in chat. Install on the server and every client.|0.6.0|GPL-3.0-only|roman25565|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/mouse_tweaks.png" width="40" alt="">|[Mouse Tweaks (Horizon)](https://github.com/ImJustJoshiin/mouse-tweaks-rust)|Mouse Tweaks inventory controls for Horizon: drag to spread or gather items, scroll to move them, one-click sorting. Off until you turn it on.|2.31.1|LGPL-3.0-or-later|Horizon contributors (horizon_inventory), YaLTeR (original Mouse Tweaks), ImJustJoshiin (packaging)|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/stackoptimized.png" width="40" alt="">|[Progress: Stack Sizes](https://github.com/roman25565/stackoptimized-horizon)|Per-item maximum stack sizes from one config file, with item-safety rules. Install on the server and every client.|2.2.0|MIT|roman25565|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/hub_effortless.png" width="40" alt="">|[Progress: Building](https://github.com/roman25565/hub-effortless-horizon)|A Rust port of Requios's Effortless Building: build modes, mirror, array, radial menu and undo, paid from the inventory, opened per player by the server.|0.4.1|LGPL-3.0-only|Requios (original), roman25565|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/living_camera.png" width="40" alt="">|[Living Camera](https://github.com/selfmonoraque5/living-camera)|A camera that moves with you: it leans into strafes, sways on turns, dips on landing and bobs with your steps|2.0.2|MIT|selfmonoraque5|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/sound_physics.png" width="40" alt="">|[Sound Physics](https://github.com/OrangeRosee/sound_physics)|Walls muffle sounds, caves echo, and a sound around a corner comes from the opening. A port of Sound Physics Remastered by henkelmax.|0.1.1|GPL-3.0-only|OrangeRosee|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/ironfurnaces.png" width="40" alt="">|[Iron Furnaces](https://github.com/AdLf0208/iron_furnaces)|A Horizon port of ironfurnaces.|0.2.30|Apache-2.0|Qelifern, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/workstation_showcase.png" width="40" alt="">|[Workstation Showcase](https://github.com/Awin-G/horizon-workstation-showcase)|Keep items in vanilla crafting tables, anvils and enchanting tables: restore on reopen, show on the block, drop when broken; anvil and Easy Magic options.|0.4.0|MPL-2.0|Awin-G, Fuzs, lavoide|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/perkgate_horizonmatica.png" width="40" alt="">|[Progress: Printer Gate](https://github.com/roman25565/perkgate-horizonmatica-horizon)|On the Hub server, the Horizonmatica printer switches on only with the progression perk Printer. Does nothing elsewhere.|0.2.1|MIT|roman25565|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/serverkeys.png" width="40" alt="">|[Progress: Keys](https://github.com/roman25565/serverkeys-horizon)|Rebindable keys and screens for server-side mods: a perk sky screen, a storage terminal and key actions, sent to the server that owns them.|0.14.5|MIT|roman25565|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/chisel.png" width="40" alt="">|[Chisel Reborn](https://github.com/AdLf0208/chisel_reborn)|The chisel tool and the whole andesite block family, with 32 variants that convert in place.|0.2.70|GPL-2.0-only|AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/totemcounter.png" width="40" alt="">|[Totem Counter](https://github.com/Xileon-exe/Totem-Counter_horizon)|Counts the totems each player has popped on their nametag, and the totems you carry.|1.1.7|MIT AND MPL-2.0|uku, Xileon-exe|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/industrialization_overdrive.png" width="40" alt="">|[Industrialization Overdrive](https://github.com/AdLf0208/industrialization_overdrive)|A Horizon port of industrialization_overdrive.|0.1.7|MIT|WhitePhant0m, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/skinsrestorer.png" width="40" alt="">|[SkinsRestorer](https://github.com/cakePhone/SkinsRestorerHorizon)|Players change their skin on a Horizon server; the signed textures property is replaced before login.|1.0.1|GPL-3.0-only|cakePhone|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/pocketstorage.png" width="40" alt="">|[Pocket Storage](https://github.com/AdLf0208/pocket_storage)|A Horizon port of pocketstorage.|0.2.21|MIT|Flanks255, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/tweakeroo.png" width="40" alt="">|[Tweakeroo](https://github.com/DUzzL/tweakeroo-horizon)|Unofficial Rust port of Tweakeroo: client-side tweaks with the original MaLiLib configuration menu. Work in progress.|0.30.2-horizon.2|LGPL-3.0-or-later|masa, sakura-ryoko, DUzzL|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/universalgrid.png" width="40" alt="">|[Universal Grid](https://github.com/AdLf0208/universalgrid)|A Horizon port of universalgrid.|0.2.7|MIT|AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/veinsweep.png" width="40" alt="">|[VeinSweep](https://github.com/ChangGengCN/VeinSweep)|按住触发键挖方块，同种相连方块一起挖掉，可随时关闭。/ Hold the trigger key to chain-break connected blocks of the same type; can be switched off.|0.6.8|MIT|ChangGengCN|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/betterpingdisplay.png" width="40" alt="">|[Better Ping Display](https://github.com/Xileon-exe/Better-Ping-Display_horizon)|Shows each player's ping in milliseconds in the player list, instead of only the connection bars.|1.0.1|MIT|Xileon-exe, vladmarica|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/createnewage.png" width="40" alt="">|[Create New Age](https://github.com/AdLf0208/createnewage)|Copper wire blocks and wires for Horizon, wired to create_reborn.|0.1.7|BSD-3-Clause|antarcticgardens, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/torchmaster.png" width="40" alt="">|[Torchmaster](https://github.com/AdLf0208/torchmaster)|A Horizon port of torchmaster.|0.2.18|MIT|Xalcon, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/handcrafted.png" width="40" alt="">|[Handcrafted](https://github.com/AdLf0208/handcrafted)|Handcrafted furniture for Horizon (assets regenerated, 0 jar bytes).|0.1.22|MIT|Terrarium, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/mysticalagradditions.png" width="40" alt="">|[Mystical Agradditions](https://github.com/AdLf0208/mystical_agradditions)|A Horizon port of mysticalagradditions.|0.2.13|MIT|BlakeBr0, AdLf0208|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/boatiview.png" width="40" alt="">|[Boat Item View](https://github.com/Xileon-exe/Boat-Item-View_horizon)|Keeps your hand and held item visible while you row a boat, with the held map and its arms placed as in vanilla.|1.0.2|LGPL-3.0-only|Xileon-exe, 50ap5ud5|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/client_seed_loader.png" width="40" alt="">|[Client Seed Loader](https://github.com/dtsivkovski/horizon-client-seedloader)|Far terrain (LODs) on multiplayer servers, generated locally from a seed you know.|0.1.1|MIT|Daniel Tsivkovski|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/proximity_voice.png" width="40" alt="">|[Proximity Voice](https://github.com/valkdzx/plasmo-voice)|Unofficial Plasmo Voice 2.x client for Horizon: proximity voice, groups, push-to-talk and voice activation.|0.5.4|LGPL-3.0-only AND BSD-3-Clause|valkdz, plasmoapp|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/lively_hands.png" width="40" alt="">|[Lively Hands](https://github.com/OrangeRosee/lively_hands)|First-person arms that hold your items and act out what you do: blow combos, two-handed bows, throws, eating, swimming and more.|0.3.1|MIT|OrangeRosee|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/loi.png" width="40" alt="">|[LOI](https://github.com/LOI-lots-of-items/LOI)|Lots of Items: a JEI-style recipe viewer. Every item beside your inventory, with search, recipes, uses, bookmarks and a + that fills the grid.|1.0.0|MIT|Uroko|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/fluxxy_pvp.png" width="40" alt="">|[Fluxxy's PvP Pack](https://github.com/fluxxy33/fluxxy-pvp-pack)|PvP helpers in one mod: low fire, food info, armour HUD, item counters, damage indicator and elytra pitch.|1.0.4|MIT|fluxxy33|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/crystal_visuals.png" width="40" alt="">|[Crystal Visuals](https://github.com/liqttt/crystal-visuals)|Clean-room Rust PvP and visual enhancement mod: hand shaders, glass armor, viewmodel, low fire/shield, fullbright, shulker peek, and PvP HUDs.|0.1.2|MIT|liqttt|
-|<img src="https://raw.githubusercontent.com/horizon-rust/horizon-mods/main/icons/rftoolsstorage.png" width="40" alt="">|[RFTools Storage](https://github.com/AdLf0208/rftools_storage)|Modular storage: a module block holding 6,400 items, sealed until locked.|0.2.29|MIT|AdLf0208|
-
-## Credits
-
-Mods, icons and screenshots belong to their authors, from [horizon-mods](https://github.com/horizon-rust/horizon-mods).
-
-
-## .smod mods (Starling / Sunrise)
-
-Untested. These are native code from independent authors that I have not reviewed. Made for Starling on 64-bit ARM; some are built against other Starling versions and may not compile. Some automate play, which many servers forbid.
-
-See [smod/CREDITS.md](smod/CREDITS.md).
+| Mod | File | License | Source |
+|---|---|---|---|
+| Create | create-6.0.11-0.2.10.smod | MIT | https://github.com/OlaHulleberg/create-sunrise |
+| Traveler's Titles | travelerstitles-0.7.0.smod | LGPL-3.0-only | https://github.com/Joeypc6/TravelersTitles-Sunrise |
+| Tristanpbty Armor Hud | tristanpbty_armor_hud-1.1.0.hnmod | MIT | https://github.com/TristanPbty/tristanpbty-armor-hud |
+| Tristanpbty Lib | tristanpbty_lib-1.1.0.hnmod | MIT | https://github.com/TristanPbty/tristanpbty-lib |
+| Daybreak | daybreak-0.6.0.smod | MIT | https://github.com/Strpdslvr/daybreak |
+| DraimHorizon Test Preview | draimhorizons-1.0.1.smod | MIT | https://github.com/DraimCiDo/DraimHorizon |
+| Mystical Agradditions | mysticalagradditions-0.3.0-alpha.1.smod | MIT | https://github.com/Nugwa628/MysticalAgradditions-Sunrise |
+| Mystical Agriculture | mysticalagriculture-0.3.0-alpha.1.smod | MIT | https://github.com/Nugwa628/MysticalAgriculture-Sunrise |
+| slime rpg | slime_rpg-v0.1.2.smod | MIT | https://github.com/Azaelve/RPG-azael |
+| Applied Energistics 2 | ae2-15.4.19.smod | LGPL-3.0-or-later AND CC-BY-NC-SA-3.0 AND CC0-1.0 AND CC-BY-4.0 | https://github.com/Joeypc6/AE2-Sunrise |
+| LetMeAFK | letmeafk-1.1.2.smod | MIT | https://github.com/SkyeSlav/letmeafk |
+| Locator Heads | locator_heads-1.1.2.smod | MIT | https://github.com/SkyeSlav/locator-heads |
+| LetMeFish | auto_fishing-1.1.2.smod | MIT | https://github.com/SkyeSlav/letmefish |
+| LetMeIn | autologin-1.2.2.smod | MIT | https://github.com/SkyeSlav/letmein |
+| Iron Furnaces | ironfurnaces-4.4.20.smod | GPL-3.0-only | https://github.com/Joeypc6/IronFurnaces-Sunrise |
+| Motion Blur | motion_blur-0.1.9.smod | MIT | https://github.com/GeorgeDev22/sunrise-motion-blur |
+| Elevator | elevatorid-1.16.12.smod | MIT | https://github.com/Joeypc6/Elevator-Sunrise |
+| Modern Markings | modernmarkings-0.4.2.smod | GPL-3.0-only | https://github.com/Joeypc6/ModernMarkings-Sunrise |
+| GeckoLib | geckolib-5.0.1.smod | MIT | https://github.com/Xmilon/sunrise-geckolib |
+| BetterQuesting | better_questing.smod | MIT | https://github.com/darkliro/better-questing |
+| GuideME | guideme-0.1.5.smod | LGPL-3.0-only | https://github.com/Joeypc6/GuideME-Sunrise |
+| JEI | jei-0.5.7.smod | MIT | https://github.com/Joeypc6/JEI-Sunrise |
+| Sunrise Minimap | minimap-0.1.1.smod | MIT | https://github.com/sunrise-org/sunrise-minimap |
+| Farmer's Delight (Sunrise port) | ported_farmersdelight-3.6.30-sunrise.2.smod | MIT | https://github.com/play-go/farmersdelight-sunrise |
+| Spatial Gui | spatial_gui-0.2.4.hnmod | MIT | https://github.com/hhhhsffd/Spatial-GUI-Horizon |
+| Modcontrols | modcontrols-1.0.0.hnmod | MIT | https://github.com/BxnnyG/mc-horizon-mod-keys |
+| Auth Me | auth_me-1.0.0.hnmod | MIT | https://github.com/Aphelioxe/horizon-auth-me |
+| LetmeDab | letmedab-0.1.0.hnmod | MIT | https://github.com/dvloperSarthak/LetmeDab |
+| Macos Input Fixes | macos_input_fixes-0.1.0.hnmod | MIT | https://github.com/xin1z/mac-input-fixes-horizon |
+| Customhud | customhud-1.8.0.hnmod | MIT | https://github.com/sonoFrangu/CustomHUD-Horizon |
+| Horizonmatica | horizonmatica-0.3.3.hnmod | MIT | https://github.com/keksi2k/horizonmatica |
+| Planar Worlds | planar_worlds-0.3.6.hnmod | MIT | https://github.com/PlanarMods/Planar-Worlds |
+| Trade Enchant Cycle | trade_enchant_cycle-1.1.0.hnmod | MIT | https://github.com/chase0023/trade-enchant-cycle |
+| Kotost Chest | kotost_chest-0.1.1.hnmod | MIT | https://github.com/Leks2000/kotost-chest |
+| Kotost Body | kotost_body-0.4.1.hnmod | MIT | https://github.com/Leks2000/kotost-body |
+| Worldedit Horizon | worldedit_horizon-1.5.3.hnmod | MIT | https://github.com/Kowge/WorldEdit_Horizon |
+| Older Servers | older_servers-2.2.0.hnmod | MIT | https://github.com/BnCatt/horizon-older-servers |
+| Megamap | megamap-0.3.11.hnmod | MIT | https://github.com/Teiwazik/teiwaziks-all-in-one-map |
+| Pickup Villagers | pickup_villagers-1.0.0.hnmod | GPL-3.0 | https://github.com/apeirs/horizon-pickup-villagers |
+| Reroll Trades | reroll_trades-1.0.0.hnmod | MIT | https://github.com/apeirs/horizon-reroll-trades |
+| Betterthanmending Horizon | betterthanmending_horizon-1.0.0.hnmod | GPL-3.0 | https://github.com/chase0023/better-than-mending-horizon |
+| Autotools | autotools-1.2.2.hnmod | MIT | https://github.com/IIOTR1OD/horizon-autotools |
+| Vcraft | vcraft.hnmod | MIT | https://github.com/anniewannieyay/vcraft-horizon |
+| Gyro | gyro-1.4.3.hnmod | MIT | https://github.com/CGR-Labs/gyro |
+| Horizon Keybind Manager | horizon_keybind_manager-0.1.0.hnmod | MIT | https://github.com/maliferen/horizon-keybind-manager |
+| Fullscreen Fix | fullscreen_fix-0.2.1.hnmod | MIT | https://github.com/voltzz900/horizon-fullscreen-fix |
+| Minimap Worldmap Waypoints Reworked | minimap_worldmap_waypoints_reworked-0.5.0.hnmod | GPL-3.0 | https://github.com/daniliammo/Minimap-Worldmap-and-waypoints-reworked |
+| Horizon Essentials | horizon_essentials.hnmod | GPL-3.0 | https://github.com/LmVictor20/horizon-essentials |
+| Horizon Legacy Join | horizon-legacy-join-18.hnmod | MIT | https://github.com/ItzJoker2YT-city/horizon-legacy-join |
+| Viahorizon | viahorizon-0.5.0.hnmod | MIT | https://github.com/TheApple05/horizon-via |
+| Rarity Borders | rarity_borders-0.1.1.hnmod | MIT | https://github.com/maliferen/horizon-rarity-borders |
+| Worldmap | worldmap-0.7.1.hnmod | MIT | https://github.com/Px228-Da-Da/horizon-worldmap |
+| Freecam | freecam-0.1.1.hnmod | MIT | https://github.com/hakergeniusz/freecam |
+| Fence Perch | fence_perch-1.0.0.hnmod | MIT | https://github.com/AyanoKaito/horizon-fence-perch |
+| Nocubes | nocubes-0.2.6.hnmod | LGPL-3.0 | https://github.com/hhhhsffd/nocubes-horizon |
+| Horizon Car | horizon_car-0.2.2.hnmod | MIT | https://github.com/E-Viktor2003/horizon-car |
+| Ayynoxs Map Pack | ayynoxs_map_pack-0.4.3.hnmod | MIT | https://github.com/GNW-Software/ayynoxs-map-pack |
+| Right Click Crops | right_click_crops-1.0.1.hnmod | MIT | https://github.com/AyanoKaito/horizon-right-click-crops |
+| Seedmap | seedmap-0.2.0.hnmod | MIT | https://github.com/AzaelMew/horizon-seedmap |
+| Chat Translate | chat_translate-0.4.1.hnmod | MIT | https://github.com/AzaelMew/horizon-chat-translate |
+| Horizon Multikeybindings | horizon-multikeybindings-0.2.7.hnmod | CC0-1.0 | https://github.com/erend74/horizon-multikeybindings |
+| Basic Hud | basic_hud-0.5.0.hnmod | MIT | https://github.com/repositorykreml1n/the-basic-hud |
+| Visuality Horizon | visuality_horizon-1.0.2.hnmod | MIT | https://github.com/BenjiSyS/visuality-horizon |
+| Crossversion | crossversion-0.8.0.hnmod | MIT | https://github.com/JustKarkat/horizon-crossversion |
+| Invisible Frames | invisible_frames-0.1.1.hnmod | MIT | https://github.com/AltMugen/horizon-invisible-frames |
+| Motion Blur | motion_blur-0.1.0.hnmod | MIT | https://github.com/levzzz5154/horizon-motion-blur |
+| Fullbright Nofog | fullbright_nofog-1.0.0.hnmod | MIT | https://github.com/Nirokx/horizon-fullbright-nofog |
+| Held Item Info | held_item_info-0.1.0.hnmod | MIT | https://github.com/AltMugen/horizon-held-item-info |
+| Horizon Skin | horizon_skin-1.0.0.hnmod | MIT | https://github.com/Bry254/horizon-skin-mod |
+| Low Fire | low_fire-1.0.1.hnmod | MIT | https://github.com/CayMac97/low-fire |
+| Svc Voice | svc_voice-0.6.0.hnmod | MIT | https://github.com/CocofireHD/svc_voice |
+| Shield Statuses | shield_statuses-1.0.0.hnmod | MIT | https://github.com/CayMac97/shield-statuses |
+| Crosshair Indicator | crosshair_indicator-1.0.0.hnmod | MIT | https://github.com/CayMac97/crosshair-indicator |
+| Greenhouse | greenhouse-0.3.0.hnmod | MIT | https://github.com/daysofmri/greenhouse |
+| Legacy Pvp | legacy_pvp-0.1.0.hnmod | MPL-2.0 | https://github.com/1038april/horizon-legacy-pvp |
+| Distant Horizons | distant_horizons-0.1.0.hnmod | LGPL-3.0 | https://github.com/denizsahin7744/distant-horizons-for-horizon-client |
+| Classic Zoom | classic_zoom-2.0.0.hnmod | GPL-3.0 | https://github.com/SU4G3/classic-zoom |
+| Particle Toggle | particle_toggle-0.1.0.hnmod | MIT | https://github.com/voduff/horizon-particle-toggle |

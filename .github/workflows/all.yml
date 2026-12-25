@@ -1,0 +1,19 @@
+name: all
+on: {push: {paths: [.github/workflows/all.yml]}}
+permissions: {contents: write}
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -e
+          rm -rf mods smod; mkdir mods
+          while read -r f u; do curl -fsSL --retry 3 -o "mods/$f" "$u"; done < downloads.txt
+          rm downloads.txt
+          git config user.name github-actions; git config user.email actions@github.com
+          git add -A mods smod downloads.txt 2>/dev/null || git add -A
+          git commit -qm "Add real .smod and .hnmod mods"; git push -q
+          zip -qj starling-mods.zip mods/* CREDITS.md
+          gh release create v4.0-starling starling-mods.zip --latest --title "Real .smod and .hnmod mods" --notes "Untested. Credits inside the zip."
+        env: {GH_TOKEN: "${{ github.token }}"}
