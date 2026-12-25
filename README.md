@@ -8,6 +8,10 @@
 
 [**Download all mods (zip)**](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/releases/latest)
 
+
+
+[**Browse the website**](https://abdulhameed8656006-prog.github.io/horizon-helpful-mods/)
+
 </div>
 
 ## Screenshots
