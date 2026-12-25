@@ -1,3 +1,5 @@
+> **Note:** These files are renamed from .hmod to .hnmod. Their contents are unchanged and they are untested on Starling. The original .hmod files are in the v2.0-26.3 release.
+
 <div align="center">
 
 # Horizon Helpful Mods
