@@ -132,3 +132,10 @@ Download the zip, unzip it and add only the mods you want in the launcher. Most 
 ## Credits
 
 Mods, icons and screenshots belong to their authors, from [horizon-mods](https://github.com/horizon-rust/horizon-mods).
+
+
+## .smod mods (Starling / Sunrise)
+
+Untested. These are native code from independent authors that I have not reviewed. Made for Starling on 64-bit ARM; some are built against other Starling versions and may not compile. Some automate play, which many servers forbid.
+
+See [smod/CREDITS.md](smod/CREDITS.md).
