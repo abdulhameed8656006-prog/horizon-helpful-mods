@@ -1,87 +1,46 @@
-# Starling mods: .smod and .hnmod
+<div align="center">
 
-Real .smod and .hnmod releases collected from their authors. None are tested or code-reviewed. Native mods run with full access, so install only ones you trust. .smod is for Sunrise-based Starling (0.9.1+); current Starling does not run old .hnmod mods. Some mods automate play, which many servers forbid.
+# Starling Mobile Mods
 
-- [Website](https://abdulhameed8656006-prog.github.io/horizon-helpful-mods/)
-- [Download all (zip)](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/releases/latest)
+22 `.smod` mods for Starling 0.9.3 on Android
 
-| Mod | File | License | Source |
-|---|---|---|---|
-| Create | create-6.0.11-0.2.10.smod | MIT | https://github.com/OlaHulleberg/create-sunrise |
-| Traveler's Titles | travelerstitles-0.7.0.smod | LGPL-3.0-only | https://github.com/Joeypc6/TravelersTitles-Sunrise |
-| Tristanpbty Armor Hud | tristanpbty_armor_hud-1.1.0.hnmod | MIT | https://github.com/TristanPbty/tristanpbty-armor-hud |
-| Tristanpbty Lib | tristanpbty_lib-1.1.0.hnmod | MIT | https://github.com/TristanPbty/tristanpbty-lib |
-| Daybreak | daybreak-0.6.0.smod | MIT | https://github.com/Strpdslvr/daybreak |
-| DraimHorizon Test Preview | draimhorizons-1.0.1.smod | MIT | https://github.com/DraimCiDo/DraimHorizon |
-| Mystical Agradditions | mysticalagradditions-0.3.0-alpha.1.smod | MIT | https://github.com/Nugwa628/MysticalAgradditions-Sunrise |
-| Mystical Agriculture | mysticalagriculture-0.3.0-alpha.1.smod | MIT | https://github.com/Nugwa628/MysticalAgriculture-Sunrise |
-| slime rpg | slime_rpg-v0.1.2.smod | MIT | https://github.com/Azaelve/RPG-azael |
-| Applied Energistics 2 | ae2-15.4.19.smod | LGPL-3.0-or-later AND CC-BY-NC-SA-3.0 AND CC0-1.0 AND CC-BY-4.0 | https://github.com/Joeypc6/AE2-Sunrise |
-| LetMeAFK | letmeafk-1.1.2.smod | MIT | https://github.com/SkyeSlav/letmeafk |
-| Locator Heads | locator_heads-1.1.2.smod | MIT | https://github.com/SkyeSlav/locator-heads |
-| LetMeFish | auto_fishing-1.1.2.smod | MIT | https://github.com/SkyeSlav/letmefish |
-| LetMeIn | autologin-1.2.2.smod | MIT | https://github.com/SkyeSlav/letmein |
-| Iron Furnaces | ironfurnaces-4.4.20.smod | GPL-3.0-only | https://github.com/Joeypc6/IronFurnaces-Sunrise |
-| Motion Blur | motion_blur-0.1.9.smod | MIT | https://github.com/GeorgeDev22/sunrise-motion-blur |
-| Elevator | elevatorid-1.16.12.smod | MIT | https://github.com/Joeypc6/Elevator-Sunrise |
-| Modern Markings | modernmarkings-0.4.2.smod | GPL-3.0-only | https://github.com/Joeypc6/ModernMarkings-Sunrise |
-| GeckoLib | geckolib-5.0.1.smod | MIT | https://github.com/Xmilon/sunrise-geckolib |
-| BetterQuesting | better_questing.smod | MIT | https://github.com/darkliro/better-questing |
-| GuideME | guideme-0.1.5.smod | LGPL-3.0-only | https://github.com/Joeypc6/GuideME-Sunrise |
-| JEI | jei-0.5.7.smod | MIT | https://github.com/Joeypc6/JEI-Sunrise |
-| Sunrise Minimap | minimap-0.1.1.smod | MIT | https://github.com/sunrise-org/sunrise-minimap |
-| Farmer's Delight (Sunrise port) | ported_farmersdelight-3.6.30-sunrise.2.smod | MIT | https://github.com/play-go/farmersdelight-sunrise |
-| Spatial Gui | spatial_gui-0.2.4.hnmod | MIT | https://github.com/hhhhsffd/Spatial-GUI-Horizon |
-| Modcontrols | modcontrols-1.0.0.hnmod | MIT | https://github.com/BxnnyG/mc-horizon-mod-keys |
-| Auth Me | auth_me-1.0.0.hnmod | MIT | https://github.com/Aphelioxe/horizon-auth-me |
-| LetmeDab | letmedab-0.1.0.hnmod | MIT | https://github.com/dvloperSarthak/LetmeDab |
-| Macos Input Fixes | macos_input_fixes-0.1.0.hnmod | MIT | https://github.com/xin1z/mac-input-fixes-horizon |
-| Customhud | customhud-1.8.0.hnmod | MIT | https://github.com/sonoFrangu/CustomHUD-Horizon |
-| Horizonmatica | horizonmatica-0.3.3.hnmod | MIT | https://github.com/keksi2k/horizonmatica |
-| Planar Worlds | planar_worlds-0.3.6.hnmod | MIT | https://github.com/PlanarMods/Planar-Worlds |
-| Trade Enchant Cycle | trade_enchant_cycle-1.1.0.hnmod | MIT | https://github.com/chase0023/trade-enchant-cycle |
-| Kotost Chest | kotost_chest-0.1.1.hnmod | MIT | https://github.com/Leks2000/kotost-chest |
-| Kotost Body | kotost_body-0.4.1.hnmod | MIT | https://github.com/Leks2000/kotost-body |
-| Worldedit Horizon | worldedit_horizon-1.5.3.hnmod | MIT | https://github.com/Kowge/WorldEdit_Horizon |
-| Older Servers | older_servers-2.2.0.hnmod | MIT | https://github.com/BnCatt/horizon-older-servers |
-| Megamap | megamap-0.3.11.hnmod | MIT | https://github.com/Teiwazik/teiwaziks-all-in-one-map |
-| Pickup Villagers | pickup_villagers-1.0.0.hnmod | GPL-3.0 | https://github.com/apeirs/horizon-pickup-villagers |
-| Reroll Trades | reroll_trades-1.0.0.hnmod | MIT | https://github.com/apeirs/horizon-reroll-trades |
-| Betterthanmending Horizon | betterthanmending_horizon-1.0.0.hnmod | GPL-3.0 | https://github.com/chase0023/better-than-mending-horizon |
-| Autotools | autotools-1.2.2.hnmod | MIT | https://github.com/IIOTR1OD/horizon-autotools |
-| Vcraft | vcraft.hnmod | MIT | https://github.com/anniewannieyay/vcraft-horizon |
-| Gyro | gyro-1.4.3.hnmod | MIT | https://github.com/CGR-Labs/gyro |
-| Horizon Keybind Manager | horizon_keybind_manager-0.1.0.hnmod | MIT | https://github.com/maliferen/horizon-keybind-manager |
-| Fullscreen Fix | fullscreen_fix-0.2.1.hnmod | MIT | https://github.com/voltzz900/horizon-fullscreen-fix |
-| Minimap Worldmap Waypoints Reworked | minimap_worldmap_waypoints_reworked-0.5.0.hnmod | GPL-3.0 | https://github.com/daniliammo/Minimap-Worldmap-and-waypoints-reworked |
-| Horizon Essentials | horizon_essentials.hnmod | GPL-3.0 | https://github.com/LmVictor20/horizon-essentials |
-| Horizon Legacy Join | horizon-legacy-join-18.hnmod | MIT | https://github.com/ItzJoker2YT-city/horizon-legacy-join |
-| Viahorizon | viahorizon-0.5.0.hnmod | MIT | https://github.com/TheApple05/horizon-via |
-| Rarity Borders | rarity_borders-0.1.1.hnmod | MIT | https://github.com/maliferen/horizon-rarity-borders |
-| Worldmap | worldmap-0.7.1.hnmod | MIT | https://github.com/Px228-Da-Da/horizon-worldmap |
-| Freecam | freecam-0.1.1.hnmod | MIT | https://github.com/hakergeniusz/freecam |
-| Fence Perch | fence_perch-1.0.0.hnmod | MIT | https://github.com/AyanoKaito/horizon-fence-perch |
-| Nocubes | nocubes-0.2.6.hnmod | LGPL-3.0 | https://github.com/hhhhsffd/nocubes-horizon |
-| Horizon Car | horizon_car-0.2.2.hnmod | MIT | https://github.com/E-Viktor2003/horizon-car |
-| Ayynoxs Map Pack | ayynoxs_map_pack-0.4.3.hnmod | MIT | https://github.com/GNW-Software/ayynoxs-map-pack |
-| Right Click Crops | right_click_crops-1.0.1.hnmod | MIT | https://github.com/AyanoKaito/horizon-right-click-crops |
-| Seedmap | seedmap-0.2.0.hnmod | MIT | https://github.com/AzaelMew/horizon-seedmap |
-| Chat Translate | chat_translate-0.4.1.hnmod | MIT | https://github.com/AzaelMew/horizon-chat-translate |
-| Horizon Multikeybindings | horizon-multikeybindings-0.2.7.hnmod | CC0-1.0 | https://github.com/erend74/horizon-multikeybindings |
-| Basic Hud | basic_hud-0.5.0.hnmod | MIT | https://github.com/repositorykreml1n/the-basic-hud |
-| Visuality Horizon | visuality_horizon-1.0.2.hnmod | MIT | https://github.com/BenjiSyS/visuality-horizon |
-| Crossversion | crossversion-0.8.0.hnmod | MIT | https://github.com/JustKarkat/horizon-crossversion |
-| Invisible Frames | invisible_frames-0.1.1.hnmod | MIT | https://github.com/AltMugen/horizon-invisible-frames |
-| Motion Blur | motion_blur-0.1.0.hnmod | MIT | https://github.com/levzzz5154/horizon-motion-blur |
-| Fullbright Nofog | fullbright_nofog-1.0.0.hnmod | MIT | https://github.com/Nirokx/horizon-fullbright-nofog |
-| Held Item Info | held_item_info-0.1.0.hnmod | MIT | https://github.com/AltMugen/horizon-held-item-info |
-| Horizon Skin | horizon_skin-1.0.0.hnmod | MIT | https://github.com/Bry254/horizon-skin-mod |
-| Low Fire | low_fire-1.0.1.hnmod | MIT | https://github.com/CayMac97/low-fire |
-| Svc Voice | svc_voice-0.6.0.hnmod | MIT | https://github.com/CocofireHD/svc_voice |
-| Shield Statuses | shield_statuses-1.0.0.hnmod | MIT | https://github.com/CayMac97/shield-statuses |
-| Crosshair Indicator | crosshair_indicator-1.0.0.hnmod | MIT | https://github.com/CayMac97/crosshair-indicator |
-| Greenhouse | greenhouse-0.3.0.hnmod | MIT | https://github.com/daysofmri/greenhouse |
-| Legacy Pvp | legacy_pvp-0.1.0.hnmod | MPL-2.0 | https://github.com/1038april/horizon-legacy-pvp |
-| Distant Horizons | distant_horizons-0.1.0.hnmod | LGPL-3.0 | https://github.com/denizsahin7744/distant-horizons-for-horizon-client |
-| Classic Zoom | classic_zoom-2.0.0.hnmod | GPL-3.0 | https://github.com/SU4G3/classic-zoom |
-| Particle Toggle | particle_toggle-0.1.0.hnmod | MIT | https://github.com/voduff/horizon-particle-toggle |
+<img src="docs/icons/create.png" width="56" alt="Create" title="Create"> <img src="docs/icons/travelerstitles.png" width="56" alt="Traveler's Titles" title="Traveler's Titles"> <img src="docs/icons/daybreak.png" width="56" alt="Daybreak" title="Daybreak"> <img src="docs/icons/mysticalagradditions.png" width="56" alt="Mystical Agradditions" title="Mystical Agradditions"> <img src="docs/icons/mysticalagriculture.png" width="56" alt="Mystical Agriculture" title="Mystical Agriculture"> <img src="docs/icons/slime_rpg.png" width="56" alt="slime rpg" title="slime rpg"> <img src="docs/icons/ae2.png" width="56" alt="Applied Energistics 2" title="Applied Energistics 2"> <img src="docs/icons/letmeafk.png" width="56" alt="LetMeAFK" title="LetMeAFK"> <img src="docs/icons/locator_heads.png" width="56" alt="Locator Heads" title="Locator Heads"> <img src="docs/icons/auto_fishing.png" width="56" alt="LetMeFish" title="LetMeFish"> <img src="docs/icons/autologin.png" width="56" alt="LetMeIn" title="LetMeIn"> <img src="docs/icons/ironfurnaces.png" width="56" alt="Iron Furnaces" title="Iron Furnaces"> <img src="docs/icons/motion_blur.png" width="56" alt="Motion Blur" title="Motion Blur"> <img src="docs/icons/elevatorid.png" width="56" alt="Elevator" title="Elevator"> <img src="docs/icons/modernmarkings.png" width="56" alt="Modern Markings" title="Modern Markings"> <img src="docs/icons/geckolib.png" width="56" alt="GeckoLib" title="GeckoLib"> <img src="docs/icons/better_questing.png" width="56" alt="BetterQuesting" title="BetterQuesting"> <img src="docs/icons/guideme.png" width="56" alt="GuideME" title="GuideME"> <img src="docs/icons/jei.png" width="56" alt="JEI" title="JEI"> <img src="docs/icons/minimap.png" width="56" alt="Sunrise Minimap" title="Sunrise Minimap"> 
+
+[**Download all (zip)**](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/releases/download/mobile-smod-26.3/starling-mobile-mods.zip) · [**Website**](https://abdulhameed8656006-prog.github.io/horizon-helpful-mods/)
+
+</div>
+
+## Install
+1. Download the zip and unzip it.
+2. In Starling, open **Installed**, tap **Import Mod** and pick one `.smod` file (not the zip).
+3. Go to **Options > Mods > Compile**.
+
+These are native mods: they need a 64-bit ARM device, run with the game's full access, and have not been tested or code-reviewed. Install only ones you trust. Some automate play, which many servers forbid. The `.hnmod` files in `mods/` do not run on current Starling.
+
+## Mods
+||Mod|What it does|Version|License|Authors|
+|-|-|-|-|-|-|
+|<img src=docs/icons/create.png width=32>|[Create](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/create-6.0.11-0.2.10.smod)|Create 6.0.11 for Sunrise: kinetics, processing, logistics and contraptions as a native mod|6.0.11-0.2.10|MIT|The Create Team / The Creators of Create, OlaHulleberg, arismoko|
+|<img src=docs/icons/travelerstitles.png width=32>|[Traveler's Titles](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/travelerstitles-0.7.0.smod)|Epic, RPG-like titles when entering biomes and dimensions.|0.7.0|LGPL-3.0-only|Sunrise port: Joeypc6, YUNGNICKYOUNG, arismoko|
+|<img src=docs/icons/daybreak.png width=32>|[Daybreak](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/daybreak-0.6.0.smod)|What you need on screen, in one menu that is nice to use|0.6.0|MIT|StripedSilver|
+||[DraimHorizon Test Preview](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/draimhorizons-1.0.1.smod)|Test preview: public J/Friends/waypoints, relay, chat and minimap. Unported native features are temporarily disabled; see release notes.|1.0.1|MIT|DraimCiDo|
+|<img src=docs/icons/mysticalagradditions.png width=32>|[Mystical Agradditions](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/mysticalagradditions-0.3.0-alpha.1.smod)|Mystical Agradditions on Sunrise (alpha, 73% parity with 9.0.5), an add-on of Mystical Agriculture. Ships the six tier-6 crops (nether star,|0.3.0-alpha.1|MIT|Sunrise port: nugwa, Horizon port: AdLf0208, BlakeBr0|
+|<img src=docs/icons/mysticalagriculture.png width=32>|[Mystical Agriculture](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/mysticalagriculture-0.3.0-alpha.1.smod)|Mystical Agriculture on Sunrise (alpha, 62% parity with 9.0.12): Inferium, Prosperity, and Soulium ores with overworld/nether worldgen (incl|0.3.0-alpha.1|MIT|Sunrise port: nugwa, Horizon port: AdLf0208, BlakeBr0|
+|<img src=docs/icons/slime_rpg.png width=32>|[slime rpg](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/slime_rpg-v0.1.2.smod)|Remake Slime Origin Remastered (MIT) buat Starling: jadi Slime — lebih kecil, lompat lebih tinggi, tanpa fall damage.|0.1.2|MIT|Azaelve|
+|<img src=docs/icons/ae2.png width=32>|[Applied Energistics 2](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/ae2-15.4.19.smod)|A matter-energy storage network: cables, drives and cells, terminals, buses, autocrafting, P2P tunnels and spatial storage. A port of Applie|15.4.19|LGPL-3.0-or-later AND CC-BY-NC-SA-3.0 AND CC0-1.0 AND CC-BY-4.0|Sunrise port: Joeypc6, Parity by: nugwa628, TeamAppliedEnergistics|
+|<img src=docs/icons/letmeafk.png width=32>|[LetMeAFK](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/letmeafk-1.1.2.smod)|Keeps you from going AFK: timed jumps, sneak, swing, punch, use, a WASD walk cycle, camera moves, spin, auto-eat, hotbar shuffling, offhand |1.1.2|MIT|SkyeSlav|
+|<img src=docs/icons/locator_heads.png width=32>|[Locator Heads](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/locator_heads-1.1.2.smod)|Shows the heads of nearby players on the locator bar, with a compass, team-coloured borders and name options. An independent Rust reimplemen|1.1.2|MIT|SkyeSlav|
+|<img src=docs/icons/auto_fishing.png width=32>|[LetMeFish](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/auto_fishing-1.1.2.smod)|Automates fishing input: reels in on the bite and casts again, with break protection, inventory rod swapping and random delays. Many servers|1.1.2|MIT|SkyeSlav|
+|<img src=docs/icons/autologin.png width=32>|[LetMeIn](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/autologin-1.2.2.smod)|Logs you in on join when a password is saved and consent is given, and watches for login/register prompts in chat, in the action bar and on |1.2.2|MIT|SkyeSlav|
+|<img src=docs/icons/ironfurnaces.png width=32>|[Iron Furnaces](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/ironfurnaces-4.4.20.smod)|Furnaces of every metal, with augments, factories and generators. A port of Iron Furnaces (Qelifern, XenoMustache, Astryxion; Apache-2.0) to|4.4.20|GPL-3.0-only|Sunrise port: Joeypc6, Qelifern (pizzaatime), XenoMustache, Astryxion, arismoko|
+|<img src=docs/icons/motion_blur.png width=32>|[Motion Blur](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/motion_blur-0.1.9.smod)|Adds smooth motion blur.|0.1.9|MIT|GeorgeDev22|
+|<img src=docs/icons/elevatorid.png width=32>|[Elevator](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/elevatorid-1.16.12.smod)|Elevators: jump to go up, sneak to go down. A port of Elevator (VsnGamer, MIT) to Sunrise's mod API.|1.16.12|MIT|Sunrise port: Joeypc6, VsnGamer|
+|<img src=docs/icons/modernmarkings.png width=32>|[Modern Markings](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/modernmarkings-0.4.2.smod)|Floor and wall markings: lines, arrows, crossings, hazard stripes, letters, numbers, warning signs and voltage tiers. A port of GTNH's Moder|0.4.2|GPL-3.0-only|Sunrise port: Joeypc6, jurrejelle, AminoGlycoSide148, GTNewHorizons|
+|<img src=docs/icons/geckolib.png width=32>|[GeckoLib](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/geckolib-5.0.1.smod)|GeckoLib is an animation engine for Minecraft mods, with support for complex 3D keyframe-based animations, 30+ easings, concurrent animation|5.0.1|MIT|Tslat, Zigy, Witixin, Gecko, The Sunrise contributors, Xmilon|
+|<img src=docs/icons/better_questing.png width=32>|[BetterQuesting](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/better_questing.smod)|A clean-room BetterQuesting for Sunrise: validated quest books, GTNH import, parties and transactional rewards.|0.3.0-dev.2|MIT|darkliro|
+|<img src=docs/icons/guideme.png width=32>|[GuideME](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/guideme-0.1.5.smod)|AE2's guidebook as a shared library for Sunrise: every mod's pages from assets/<ns>/ae2guide, W over an item to open its page, 3D scenes you|0.1.5|LGPL-3.0-only|Sunrise port: Joeypc6, AppliedEnergistics2 team (guidebook)|
+|<img src=docs/icons/jei.png width=32>|[JEI](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/jei-0.5.7.smod)|Just Enough Items on Sunrise: the item list and search in the game's own panel, R/U recipes and uses, the recipe window, "+" transfer and bo|0.5.7|MIT|Sunrise port: Joeypc6, mezz|
+|<img src=docs/icons/minimap.png width=32>|[Sunrise Minimap](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/minimap-0.1.1.smod)|A live terrain map for the HUD|0.1.1|MIT|Sunrise|
+||[Farmer's Delight (Sunrise port)](https://github.com/abdulhameed8656006-prog/horizon-helpful-mods/raw/main/mods/ported_farmersdelight-3.6.30-sunrise.2.smod)|Native Sunrise port of Farmer's Delight Refabricated 3.6.30 (Minecraft 26.3)|3.6.30-sunrise.2|MIT|play-go|
+
+Mods and icons belong to their authors. See [CREDITS.md](CREDITS.md).
